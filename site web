@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>YassirTech Store</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #FFD700;
+}
+
+/* Header / Logo / Nav */
+header {
+    background-color: #000;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(255,215,0,0.3);
+}
+header img { height: 140px; } /* Logo kbir */
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #1a1a1a;
+    padding: 12px;
+}
+nav a {
+    color: #FFD700;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover { color: #fff; }
+
+/* Main Container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Card Style */
+.card {
+    background: #1E1E1E;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 15px rgba(255,215,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255,215,0,0.4);
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.card h2 {
+    margin: 10px;
+    font-size: 16px;
+    color: #FFD700;
+}
+.card p {
+    margin: 5px 10px;
+    font-size: 14px;
+    color: #fff;
+}
+.price { color: #FF4500; font-weight: bold; font-size: 16px; margin: 5px 10px; }
+
+/* WhatsApp Button */
+.btn {
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    display: block;
+    margin: 10px;
+    font-weight: bold;
+}
+.btn:hover { background-color: #128C7E; }
+
+/* Footer */
+footer {
+    background: #000;
+    color: #FFD700;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="YassirTech Logo">
+</header>
+
+<nav>
+    <a href="#HP">HP</a>
+    <a href="#Lenovo">Lenovo</a>
+    <a href="#Acer">Acer</a>
+    <a href="#Asus">Asus</a>
+    <a href="#Dell">Dell</a>
+</nav>
+
+<div class="container">
+
+    <!-- HP x360 -->
+    <div class="card" id="HP">
+        <img src="RYZEN 7 PRO 5850U.jpg" alt="HP x360 Ryzen 7">
+        <h2>HP x360 435 G8 Ryzen 7 Pro</h2>
+        <p>13.3 pouces | 16GB RAM | 512GB SSD | 16 CPU</p>
+        <p class="price">4100 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+HP+x360+Ryzen+7" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- HP Elitebook 840 G7 I5 10TH -->
+    <div class="card">
+        <img src="840 G7 I5 10TH TACTILE.jpg" alt="HP Elitebook 840 G7 i5 10eme">
+        <h2>HP Elitebook 840 G7 i5 10eme</h2>
+        <p>14 pouces | 8GB RAM | 256GB SSD | Tactile</p>
+        <p class="price">3300 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+HP+Elitebook+840+G7+i5" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- HP Elitebook 840 G9 I7 1265U -->
+    <div class="card">
+        <img src="840 G9 TACTILE.jpg" alt="HP Elitebook 840 G9 i7 1265U">
+        <h2>HP Elitebook 840 G9 i7 1265U</h2>
+        <p>14 pouces | 32GB RAM | 512GB SSD | Tactile</p>
+        <p class="price">6400 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+HP+Elitebook+840+G9+1265U" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- HP Elitebook 840 G10 -->
+    <div class="card">
+        <img src="840 G10 TACTILE.jpg" alt="HP Elitebook 840 G10">
+        <h2>HP Elitebook 840 G10 Tactile</h2>
+        <p>14 pouces | 32GB RAM | 512GB SSD | Tactile</p>
+        <p class="price">7200 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+HP+Elitebook+840+G10" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- Lenovo Thinkpad T14s -->
+    <div class="card" id="Lenovo">
+        <img src="T14S.jpg" alt="Lenovo Thinkpad T14s">
+        <h2>Lenovo Thinkpad T14s i7 11eme</h2>
+        <p>14 pouces | 8GB RAM | 512GB SSD | Iris XE</p>
+        <p class="price">3800 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+Lenovo+Thinkpad+T14s" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- Asus TUF Gaming -->
+    <div class="card" id="Asus">
+        <img src="ASUS GTX 1050.jpg" alt="Asus TUF Gaming GTX 1050">
+        <h2>Asus TUF Gaming i5 7300HQ</h2>
+        <p>15 pouces | 8GB RAM | 1TB HDD + 128GB SSD | GTX 1050 2GB</p>
+        <p class="price">3500 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+Asus+TUF+Gaming" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- Dell Latitude 7330 i7 12eme -->
+    <div class="card" id="Dell">
+        <img src="DELL I7 12 TACTILE.jpg" alt="Dell Latitude 7330 i7 12eme">
+        <h2>Dell Latitude 7330 i7 12eme</h2>
+        <p>14 pouces | 16GB RAM | 256GB SSD | Tactile</p>
+        <p class="price">4550 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+Dell+Latitude+7330" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+    <!-- Dell Latitude i7 11eme -->
+    <div class="card">
+        <img src="DELL I7 11 TACTILE.jpg" alt="Dell Latitude i7 11eme">
+        <h2>Dell Latitude i7 11eme</h2>
+        <p>14 pouces | 16GB RAM | 512GB SSD | Tactile</p>
+        <p class="price">4350 DH</p>
+        <a class="btn" href="https://wa.me/212668732114?text=Salut,+je+veux+commander+Dell+Latitude+11eme" target="_blank">Commander via WhatsApp</a>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 YassirTech Store | Contact: +212 668 732 114
+</footer>
+
+</body>
+</html>
